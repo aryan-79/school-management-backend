@@ -1,0 +1,1 @@
+ALTER TABLE "students" ADD COLUMN "payment_due_months" integer DEFAULT 0 NOT NULL;

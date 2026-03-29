@@ -1,0 +1,1 @@
+ALTER TABLE "classes" ALTER COLUMN "exams" DROP NOT NULL;
